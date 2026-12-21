@@ -1,0 +1,9 @@
+{
+  "workspace": "~/workspace",
+  "daily_target": 30,
+  "owner": "Your Name",
+  "profile": "Your degree / target role",
+  "paths": {
+    "tracker": "~/workspace/power-setup/JOB_APPLICATION_TRACKER.md"
+  }
+}

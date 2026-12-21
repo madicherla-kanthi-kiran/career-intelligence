@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "career-intelligence"
+version = "1.0.0"
+description = "Local, read-only career dashboard and next-action engine"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+career-intelligence = "career_intelligence.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["career_intelligence*"]
