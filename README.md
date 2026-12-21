@@ -115,6 +115,9 @@ together and how the ranking works.
 
 ## Tests
 
+16 tests.
+
+
 ```bash
 python3 -m unittest discover -s tests -v
 ```
@@ -123,6 +126,12 @@ Tests use synthetic fixtures only — never a real tracker — and cover
 date/pay/region parsing, de-duplication, assessment extraction, privacy
 sanitising, missing-source behaviour, project scoring, dashboard
 rendering, and the local HTTP server.
+
+## Zero-cost mode
+
+Report caching keyed on source files, single-file static export for
+free hosting, and bundled sample data — see
+[docs/FREE_TIER.md](docs/FREE_TIER.md).
 
 ## License
 
