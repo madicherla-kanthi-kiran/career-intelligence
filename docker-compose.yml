@@ -1,0 +1,21 @@
+# Local demo stack for career-intelligence. One service, no secrets, no volumes:
+# state is in-memory/example data and resets when the container stops.
+services:
+  app:
+    build: .
+    ports:
+      - "8765:8765"
+    environment:
+      PORT: "8765"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/healthz')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
