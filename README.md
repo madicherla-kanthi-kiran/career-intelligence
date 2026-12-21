@@ -1,5 +1,6 @@
 # Career Intelligence
 
+[![CI](https://github.com/madicherla-kanthi-kiran/career-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/madicherla-kanthi-kiran/career-intelligence/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 A local, read-only career dashboard and next-action engine for a single
 job hunt: a daily application target, an assessment queue, exam deadlines,
 project and portfolio health, study progress, and freelancing next steps —
